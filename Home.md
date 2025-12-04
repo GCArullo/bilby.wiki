@@ -1,4 +1,4 @@
-# Welcome to the bilby_greg wiki!
+# Welcome to the bilby_sinegaussians wiki!
 
 ## Shared Conda Environment
 
