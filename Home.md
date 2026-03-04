@@ -26,8 +26,8 @@ The ```bilby_greg_lvk``` environment can be activated by running
 
 This environment has the same ```bilby```, ```bilby_pipe``` and ```lalsuite``` versions
 
- - ```bilby```==2.2.2.1
- - ```bilby_pipe```==1.4.0
- - ```lalsuite```==7.23
+ - ```bilby```==2.6.0
+ - ```bilby_pipe```==1.6.0
+ - ```lalsuite```==7.25
 
-as were found in the ```pe_summary``` file found at https://ldas-jobs.ligo.caltech.edu/~charlie.hoy/O4/S231123cg/NR/0483_edge_on_fref_10/html/Downloads.html. 
+as were found in the ```pe_summary``` file found at https://ldas-jobs.ligo.caltech.edu/~charlie.hoy/O4/S231123cg/catalog_settings/snr_bug_reruns/all/html/Downloads.html.
