@@ -8,7 +8,7 @@ The ```bilby_greg``` environment can be activated by running
 
 This environment has the `sine_gaussians_addition` branch of this repo, and contains the following packages:
 
- - ```bilby_pipe```==1.6.0
+ - ```bilby_pipe```==1.6.0 - (https://git.ligo.org/gregorio.carullo/bilby-pipe-gc)
  - ```numpy```==1.24.4
  - ```lalsuite```==7.26.4
 
