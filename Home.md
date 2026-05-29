@@ -16,7 +16,7 @@ This environment has the `sine_gaussians_addition` branch of this repo, and cont
 The environment was created through:
 
 ```
-conda create -n bilby_greg python=3.10.16
+conda create -n bilby_greg python=3.11.15
 conda install ipykernel
 ```
 
